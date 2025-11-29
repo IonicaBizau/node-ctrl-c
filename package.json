@@ -3,6 +3,7 @@
   "version": "2.3.3",
   "description": "Allows you to ignore the CTRL + C keypress",
   "main": "lib/index.js",
+  "types": "lib/index.d.ts",
   "scripts": {
     "test": "node example"
   },
